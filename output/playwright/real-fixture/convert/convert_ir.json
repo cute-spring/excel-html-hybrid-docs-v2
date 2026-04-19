@@ -1,0 +1,131 @@
+{
+  "workbook": {
+    "source_file": "tests/fixtures/complex_real_workbook.xlsx",
+    "sheet_count": 5,
+    "mode": "fidelity"
+  },
+  "pages": [
+    {
+      "id": "page_Shipping Data",
+      "sheet_name": "Shipping Data",
+      "title": "Shipping Data",
+      "navigation": [],
+      "blocks": [
+        {
+          "id": "Shipping Data_heading",
+          "type": "heading",
+          "text": "Shipping Data",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        },
+        {
+          "id": "Shipping Data_collapse_note",
+          "type": "note",
+          "text": "Hidden rows: 0, hidden columns: 3.",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "page_Aanya Zhang",
+      "sheet_name": "Aanya Zhang",
+      "title": "Aanya Zhang",
+      "navigation": [],
+      "blocks": [
+        {
+          "id": "Aanya Zhang_heading",
+          "type": "heading",
+          "text": "Aanya Zhang",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "page_Charlie Bui",
+      "sheet_name": "Charlie Bui",
+      "title": "Charlie Bui",
+      "navigation": [],
+      "blocks": [
+        {
+          "id": "Charlie Bui_heading",
+          "type": "heading",
+          "text": "Charlie Bui",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "page_Connor Betts",
+      "sheet_name": "Connor Betts",
+      "title": "Connor Betts",
+      "navigation": [],
+      "blocks": [
+        {
+          "id": "Connor Betts_heading",
+          "type": "heading",
+          "text": "Connor Betts",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "page_Main Pivots",
+      "sheet_name": "Main Pivots",
+      "title": "Main Pivots",
+      "navigation": [],
+      "blocks": [
+        {
+          "id": "Main Pivots_heading",
+          "type": "heading",
+          "text": "Main Pivots",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        },
+        {
+          "id": "Main Pivots_drawing_note",
+          "type": "note",
+          "text": "Detected 5 drawing anchor(s). Hints: This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used., This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used., This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used.",
+          "html": null,
+          "role": null,
+          "render": null,
+          "content": null,
+          "src": null,
+          "extra": {}
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

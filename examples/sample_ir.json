@@ -1,0 +1,28 @@
+{
+  "workbook": {
+    "source_file": "sample.xlsx",
+    "sheet_count": 2,
+    "mode": "fidelity"
+  },
+  "pages": [
+    {
+      "id": "sheet_exam_01",
+      "sheet_name": "Exam1",
+      "title": "试题一",
+      "navigation": [
+        {
+          "label": "下一题",
+          "target_page_id": "sheet_exam_02"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "blk_001",
+          "type": "heading",
+          "text": "试题一"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

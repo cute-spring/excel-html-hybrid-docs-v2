@@ -1,0 +1,99 @@
+{
+  "report_type": "convert",
+  "generated_at": "2026-04-19T09:42:56+00:00",
+  "source_file": "tests/fixtures/complex_real_workbook.xlsx",
+  "status": "success",
+  "mode": "fidelity",
+  "outputs": {
+    "html_files": [
+      "output/playwright/real-fixture/convert/html/Shipping Data.html",
+      "output/playwright/real-fixture/convert/html/Aanya Zhang.html",
+      "output/playwright/real-fixture/convert/html/Charlie Bui.html",
+      "output/playwright/real-fixture/convert/html/Connor Betts.html",
+      "output/playwright/real-fixture/convert/html/Main Pivots.html"
+    ],
+    "ir_file": "output/playwright/real-fixture/convert/convert_ir.json",
+    "assets": []
+  },
+  "summary": {
+    "html_file_count": 5,
+    "asset_count": 0,
+    "selected_page_count": 5,
+    "warning_count": 0,
+    "error_count": 0
+  },
+  "flow_summary": {
+    "configured_flow_region_count": 0,
+    "configured_flow_region_with_anchor_matches": 0,
+    "flow_hint_count": 3,
+    "configured_regions": [],
+    "flow_hints": [
+      {
+        "anchor_type": "twoCellAnchor",
+        "from": {
+          "col": 5,
+          "row": 17,
+          "colOff": 195943,
+          "rowOff": 152399
+        },
+        "to": {
+          "col": 7,
+          "row": 27,
+          "colOff": 549729,
+          "rowOff": 101828
+        },
+        "text_hints": [
+          "This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used."
+        ],
+        "likely_flowchart": true
+      },
+      {
+        "anchor_type": "twoCellAnchor",
+        "from": {
+          "col": 7,
+          "row": 17,
+          "colOff": 680357,
+          "rowOff": 152399
+        },
+        "to": {
+          "col": 10,
+          "row": 27,
+          "colOff": 402771,
+          "rowOff": 101828
+        },
+        "text_hints": [
+          "This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used."
+        ],
+        "likely_flowchart": true
+      },
+      {
+        "anchor_type": "twoCellAnchor",
+        "from": {
+          "col": 10,
+          "row": 17,
+          "colOff": 533398,
+          "rowOff": 152399
+        },
+        "to": {
+          "col": 13,
+          "row": 27,
+          "colOff": 402770,
+          "rowOff": 101828
+        },
+        "text_hints": [
+          "This shape represents a slicer. Slicers are supported in Excel 2010 or later.\n\nIf the shape was modified in an earlier version of Excel, or if the workbook was saved in Excel 2003 or earlier, the slicer cannot be used."
+        ],
+        "likely_flowchart": true
+      }
+    ]
+  },
+  "page_selection": [
+    "Shipping Data",
+    "Aanya Zhang",
+    "Charlie Bui",
+    "Connor Betts",
+    "Main Pivots"
+  ],
+  "warnings": [],
+  "errors": []
+}

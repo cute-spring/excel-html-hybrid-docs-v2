@@ -1,0 +1,31 @@
+template_id: exam-template-v1
+
+workbook:
+  default_mode: fidelity
+
+sheets:
+  Exam1:
+    page_id: sheet_exam_01
+    page_type: question
+    title_range: A1:H2
+
+    nav_links:
+      - source_cell: J2
+        action: go_to_sheet
+        target_sheet: Exam2
+        label: 下一题
+
+    collapses:
+      - rows: "20:36"
+        title: 详细说明
+        default_open: false
+
+    flow_regions:
+      - range: "B10:H20"
+        parser: manual_mermaid
+        mermaid: |
+          flowchart TD
+          A[开始] --> B[输入信息]
+          B --> C{是否通过}
+          C -->|是| D[提交]
+          C -->|否| E[返回修改]

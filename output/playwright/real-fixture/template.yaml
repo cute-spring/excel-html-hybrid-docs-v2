@@ -1,0 +1,24 @@
+
+template_id: real-complex-template
+workbook:
+  default_mode: fidelity
+html:
+  include_sheet_meta: true
+  include_hidden_rows: false
+  include_hidden_columns: false
+  export_one_file_per_sheet: true
+reporting:
+  write_scan_report: true
+  write_convert_report: true
+  write_ir: true
+sheets:
+  Shipping Data:
+    page_id: page_shipping
+  Aanya Zhang:
+    page_id: page_aanya
+  Charlie Bui:
+    page_id: page_charlie
+  Connor Betts:
+    page_id: page_connor
+  Main Pivots:
+    page_id: page_pivots
